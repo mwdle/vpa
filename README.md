@@ -2,7 +2,7 @@
 
 A stateful, realtime collaborative black & white canvas server built with Node.js, WebSockets, and HTML5 Canvas.
 
-This project is a standalone software port of the Arduino-based [IDC - I2C Display Controller](https://github.com/mwdle/IDC). A live instance is available at [vpa.mwdle.com](https://vpa.mwdle.com).
+This project is a standalone software port of the Arduino-based [IDC - I2C Display Controller](https://github.com/mwdle/IDC). A live instance is available at [vpa.mikewad.com](https://vpa.mikewad.com).
 
 ## Configuration
 
